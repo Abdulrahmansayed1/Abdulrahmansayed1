@@ -18,9 +18,9 @@ Computer Science and Artificial Intelligence student at Minia National Universit
 
 ### Skills
 
-**Languages and data:** Python (primary), SQL, C++, Java, Pandas, NumPy
-**Machine learning:** Scikit-learn, XGBoost, LightGBM, SMOTE, TF-IDF, NLTK, Matplotlib, Seaborn
-**Areas:** classification, time-series forecasting, anomaly detection, EDA, feature engineering, model evaluation
+- **Languages and data:** Python (primary), SQL, C++, Java, Pandas, NumPy
+- **Machine learning:** Scikit-learn, XGBoost, LightGBM, SMOTE, TF-IDF, NLTK, Matplotlib, Seaborn
+- **Areas:** classification, time-series forecasting, anomaly detection, EDA, feature engineering, model evaluation
 
 ### Contact
 
